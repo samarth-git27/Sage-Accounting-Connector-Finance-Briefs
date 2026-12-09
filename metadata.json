@@ -1,0 +1,6 @@
+{
+  "name": "Buki — Sage Accounting Connector & Finance Briefs",
+  "description": "Forward-deployed Sage Accounting v3.1 connector for Buki with canonical normalization, autonomous scheduled sync, Finance module, and grounded executive briefs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
