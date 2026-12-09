@@ -8,7 +8,7 @@ Designed around Buki's canonical `FinanceProvider` contract (`buki-connector-kit
 
 ## Core Capabilities
 
-- **Sage v3.1 Canonical Connector (`src/data/canonical/sage/`)**: Pulls `ledger_accounts`, `contacts`, `sales_invoices`, `purchase_invoices`, `bank_accounts`, and `bank_transactions` using `?attributes=all` and `$next` envelope pagination, normalizing them into Buki's `LedgerAccount`, `Party`, `Invoice`, and `BankTransaction` models.
+- **Sage v3.1 Canonical Connector (`src/data/canonical/sage/`)**: It Pulls `ledger_accounts`, `contacts`, `sales_invoices`, `purchase_invoices`, `bank_accounts`, and `bank_transactions` using `?attributes=all` and `$next` envelope pagination, normalizing them into Buki's `LedgerAccount`, `Party`, `Invoice`, and `BankTransaction` models.
 - **Strict Canonical Integrity**:
   - **Absent, never defaulted**: Optional fields omitted or blank in Sage (`dueDate`, `email`, `code`) remain `undefined` rather than being coerced to `""` or synthetic defaults, preventing undated open invoices from being misclassified as overdue.
   - **Native multi-currency preservation**: Totals across `GBP`, `EUR`, and `USD` remain separate per currency without inventing FX conversion rates.
